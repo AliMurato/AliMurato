@@ -23,7 +23,7 @@ My bachelor's thesis focused on a comparative analysis of Unity and Unreal Engin
 
 ### University & Basic Experience
 - Unreal Engine 5 — university project experience and understanding of the basics
-- C++, Blueprint — basic experience from Unreal Engine and university-related work
+- C++, Blueprints Visual Scripting — basic experience from Unreal Engine and university-related work
 - WPF / XAML — basic experience from a desktop application project
 
 ### Languages

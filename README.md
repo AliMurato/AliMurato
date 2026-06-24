@@ -11,23 +11,19 @@ My bachelor's thesis focused on a comparative analysis of Unity and Unreal Engin
 ## Main Skills
 
 ### Game Development
-- C#
-- Unity
-- Git
+- C#, Unity, Git
 
 ### QA & Testing
 - Manual testing
 - Bug reporting
-- Jira
-- YouTrack
+- Jira, YouTrack
 
 ### Databases
 - PostgreSQL
-- SQL
 
 ### University & Basic Experience
-- Unreal Engine — university project experience and understanding of the basics
-- C++ — basic experience from Unreal Engine and university-related work
+- Unreal Engine 5 — university project experience and understanding of the basics
+- C++, Blueprint — basic experience from Unreal Engine and university-related work
 - WPF / XAML — basic experience from a desktop application project
 
 ### Languages
